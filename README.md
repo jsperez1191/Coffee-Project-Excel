@@ -29,8 +29,6 @@ The `Dashboard` sheet combines three pivot-driven visuals into one view:
 - **Sales by country** (bar chart) — from the `CountryBarChart` pivot
 - **Top 5 customers by sales** (bar chart) — from the `Top5Customers` pivot
 
-![Coffee sales dashboard showing sales by month and coffee type, sales by country, and top 5 customers](assets/dashboard.png)
-
 ## Key Insights
 
 - **Total sales: $45,134.25** across the full 2019–2022 period
