@@ -6,6 +6,13 @@ An Excel-based analysis of a coffee retailer's sales data, exploring revenue tre
 
 This project analyzes **1,000 orders** placed between **January 2019 and August 2022**, covering customers in the United States, Ireland, and the United Kingdom. The goal is to understand which products, roast types, and regions drive revenue, and to surface those insights in a single at-a-glance dashboard.
 
+## Tools Used
+
+- **Microsoft Excel** — PivotTables, PivotCharts, and dashboard layout
+
+## Skille Used
+- 
+
 ## Dataset
 
 The workbook contains three raw data tables plus supporting pivot/summary sheets:
@@ -37,9 +44,6 @@ The `Dashboard` sheet combines three pivot-driven visuals into one view:
 - **Light roast outsells the others** ($17,354), ahead of Medium ($14,600) and Dark ($13,179)
 - **Loyalty card holders are a minority of revenue** — non-members account for $24,216 vs. $20,918 from loyalty members, suggesting loyalty enrollment isn't yet capturing the majority of sales
 
-## Tools Used
-
-- **Microsoft Excel** — PivotTables, PivotCharts, and dashboard layout
 
 ## Repository Structure
 
