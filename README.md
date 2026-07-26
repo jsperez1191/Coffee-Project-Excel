@@ -11,7 +11,9 @@ This project analyzes **1,000 orders** placed between **January 2019 and August 
 - **Microsoft Excel** — PivotTables, PivotCharts, and dashboard layout
 
 ## Skille Used
-- 
+- **XLOOKUP**
+- **INDEX MATCHING**
+- **FORMATTING COLUMNS FOR BETTER UNDERSTANDING**
 
 ## Dataset
 
