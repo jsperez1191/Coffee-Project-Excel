@@ -66,9 +66,3 @@ Coffee_Project.xlsx
 2. Open in Excel (or a compatible spreadsheet app)
 3. View the `Dashboard` sheet for the summary visuals, or explore the underlying pivot tables and raw data on the other sheets
 4. If you modify the raw `orders` data, right-click any pivot table and select **Refresh** to update the charts
-
-## Possible Next Steps
-
-- Break out sales trends by roast type over time, not just coffee type
-- Segment loyalty vs. non-loyalty customers by average order value
-- Add year-over-year growth calculations to the dashboard
